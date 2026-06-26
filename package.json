@@ -1,0 +1,19 @@
+{
+  "name": "react-esbuild-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild src/index.js --loader:.js=jsx --bundle --minify --outfile=dist/bundle.js",
+    "start": "esbuild src/index.js --loader:.js=jsx --bundle --minify --outfile=dist/bundle.js --serve=3000 --servedir=dist --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
